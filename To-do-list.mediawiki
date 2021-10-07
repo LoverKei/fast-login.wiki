@@ -7,7 +7,7 @@ user C/R 생성 (O)
 mongoDB 연동 (ING)
   - model / repository / service 구조 구성 (O)
   - insert, find 동작 확인 (O)
-  - INDEX 처리. (ID, PHONE, EMAIL UNIQUE) (O) 중복 데이터는 DB Index 로 1차 막음.
+  - INDEX 처리. (ID, PHONE, EMAIL UNIQUE) --> 중복 데이터는 DB Index 로 1차 막음. (O)
 
 
 redis 연동
