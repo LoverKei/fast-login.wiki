@@ -1,0 +1,24 @@
+project 구성 (O)
+  - 구조 만들기 (O)
+
+user C/R 생성 (O)
+  - create / read 동작 임시 구현 (O)
+
+mongoDB 연동 (O)
+  - model / repository / service 구조 구성 (O)
+  - insert, find 동작 확인 (O)
+
+
+redis 연동
+  - user 생성 시, redis 에 저장
+  - find user 시, redis 에 가져오도록 하여 redis 동작 확인
+
+auth API 구현
+  - JWT 추가
+  - duplicate check (email, phone)
+  - phone 인증 로직 추가
+
+user API 구현
+  - get user API 구현
+
+
