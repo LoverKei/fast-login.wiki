@@ -10,9 +10,9 @@ mongoDB 연동 (ING)
   - INDEX 처리. (ID, PHONE, EMAIL UNIQUE) --> 중복 데이터는 DB Index 로 1차 막음. (O)
 
 
-redis 연동
-  - user 생성 시, redis 에 저장
-  - find user 시, redis 에 가져오도록 하여 redis 동작 확인
+redis 연동 (O)
+  - user 생성 시, redis 에 저장 (O)
+  - find user 시, redis 에 가져오도록 하여 redis 동작 확인 (O)
 
 auth API 구현
   - JWT 추가
