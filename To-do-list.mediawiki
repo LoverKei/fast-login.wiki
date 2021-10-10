@@ -15,11 +15,11 @@ redis 연동 (O)
   - find user 시, redis 에 가져오도록 하여 redis 동작 확인 (O)
 
 auth API 구현
-  - JWT 추가
+  - JWT 추가 (O)
   - duplicate check (email, phone)
   - phone 인증 로직 추가
-  - 회원가입 API
-  - 로그인 API
+  - 회원가입 API 
+  - 로그인 API (O)
 
 user API 구현 (O)
   - get user API 구현 (O)
