@@ -16,7 +16,7 @@ redis 연동 (O)
 
 auth API 구현
   - JWT 추가 (O)
-  - duplicate check (email, phone)
+  - duplicate check (email, phone) (O)
   - phone 인증 로직 추가
   - 회원가입 API 
   - 로그인 API (O)
