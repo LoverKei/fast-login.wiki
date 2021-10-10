@@ -17,11 +17,13 @@ redis 연동 (O)
 auth API 구현
   - JWT 추가 (O)
   - duplicate check (email, phone) (O)
-  - phone 인증 로직 추가
-  - 회원가입 API 
+  - phone 인증 로직 추가 (O)
+  - 회원가입 API (O)
   - 로그인 API (O)
 
 user API 구현 (O)
   - get user API 구현 (O)
+  - reset password API 구현(X)
+
 
 
