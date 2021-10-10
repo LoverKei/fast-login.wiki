@@ -18,8 +18,10 @@ auth API 구현
   - JWT 추가
   - duplicate check (email, phone)
   - phone 인증 로직 추가
+  - 회원가입 API
+  - 로그인 API
 
-user API 구현
-  - get user API 구현
+user API 구현 (O)
+  - get user API 구현 (O)
 
 
